@@ -1,0 +1,56 @@
+erDiagram
+    CLASS_SECTION ||--o{ STUDENT : "has"
+    STUDENT ||--o{ MARKS : "scores"
+    SUBJECT ||--o{ MARKS : "assessed in"
+    STUDENT ||--o{ ATTENDANCE : "attends"
+    SUBJECT ||--o{ ATTENDANCE : "held for"
+    STUDENT ||--o{ SUBJECT_RESULT : "gets"
+    SUBJECT ||--o{ SUBJECT_RESULT : "graded in"
+    CLASS_SECTION {
+        varchar2 section_id PK
+        varchar2 section_name
+        number semester
+        varchar2 academic_year
+    }
+    STUDENT {
+        varchar2 student_id PK
+        varchar2 student_name
+        varchar2 section_id FK
+    }
+    SUBJECT {
+        varchar2 subject_code PK
+        varchar2 subject_name
+        number credits
+        number max_total
+    }
+    MARKS {
+        varchar2 student_id PK,FK
+        varchar2 subject_code PK,FK
+        number assignment_marks
+        number midterm_marks
+        number endsem_marks
+        char assignment_absent
+        char midterm_absent
+        char endsem_absent
+    }
+    ATTENDANCE {
+        varchar2 student_id PK,FK
+        varchar2 subject_code PK,FK
+        date att_month PK
+        number classes_held
+        number classes_attended
+    }
+    SUBJECT_RESULT {
+        varchar2 student_id PK,FK
+        varchar2 subject_code PK,FK
+        number total_marks
+        varchar2 grade
+        number grade_point
+        varchar2 result_status
+    }
+    GRADE_SCALE {
+        number min_marks PK
+        varchar2 grade
+        number grade_point
+        varchar2 result_status
+    }

@@ -1,0 +1,13 @@
+student_id,student_name,section,classes_held,classes_attended,attendance_pct,attendance_status,data_source
+S055,Saanvi Rao,B,304,158,51.97,Critical,SYNTHETIC
+S044,Aditya Malhotra,B,304,168,55.26,Critical,SYNTHETIC
+S035,Dhruv Malhotra,B,304,176,57.89,Critical,SYNTHETIC
+S036,Aarav Khanna,B,304,199,65.46,Low,SYNTHETIC
+S058,Myra Kumar,B,304,206,67.76,Low,SYNTHETIC
+S018,Kiara Mehta,A,304,209,68.75,Low,SYNTHETIC
+S042,Sneha Sharma,B,304,213,70.07,Low,SYNTHETIC
+S010,Priya Patel,A,304,216,71.05,Low,SYNTHETIC
+S025,Dhruv Tiwari,A,304,219,72.04,Low,SYNTHETIC
+S022,Siddharth Singh,A,304,222,73.03,Low,SYNTHETIC
+S014,Ananya Chopra,A,304,222,73.03,Low,SYNTHETIC
+S054,Arjun Joshi,B,304,227,74.67,Low,SYNTHETIC

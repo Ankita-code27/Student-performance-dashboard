@@ -1,0 +1,41 @@
+erDiagram
+    VW_DIM_STUDENT ||--o{ VW_FACT_RESULT : "student_id"
+    VW_DIM_SUBJECT ||--o{ VW_FACT_RESULT : "subject_code"
+    VW_DIM_STUDENT ||--o{ VW_FACT_ATTENDANCE : "student_id"
+    VW_DIM_SUBJECT ||--o{ VW_FACT_ATTENDANCE : "subject_code"
+    VW_DIM_MONTH ||--o{ VW_FACT_ATTENDANCE : "month_start"
+    VW_DIM_STUDENT {
+        varchar2 student_id PK
+        varchar2 student_name
+        varchar2 section
+        varchar2 overall_result
+        varchar2 attendance_status
+    }
+    VW_DIM_SUBJECT {
+        varchar2 subject_code PK
+        varchar2 subject_name
+        number credits
+    }
+    VW_DIM_MONTH {
+        date month_start PK
+        number year_no
+        number month_no
+        varchar2 month_label
+    }
+    VW_FACT_RESULT {
+        varchar2 student_id FK
+        varchar2 subject_code FK
+        number total_marks
+        varchar2 grade
+        number grade_point
+        varchar2 result_status
+        number subject_attendance_pct
+    }
+    VW_FACT_ATTENDANCE {
+        varchar2 student_id FK
+        varchar2 subject_code FK
+        date month_start FK
+        number classes_held
+        number classes_attended
+        number attendance_pct
+    }

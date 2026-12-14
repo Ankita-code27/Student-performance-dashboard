@@ -1,0 +1,42 @@
+table,issue_type,student_id,subject_code,month,field,detail
+marks,ABSENT_FORMAT,S014,CS203,,endsem_marks,Absent written as 'ab'
+marks,ABSENT_FORMAT,S040,CS204,,midterm_marks,Absent written as 'Absent'
+marks,NAME_FORMAT,S026,CS202,,,'Myra Bose' written as 'MYRA BOSE'
+marks,NAME_FORMAT,S021,CS203,,,'Reyansh Reddy' written as 'reyansh reddy'
+marks,NAME_FORMAT,S035,CS202,,,'Dhruv Malhotra' written as '  Dhruv Malhotra  '
+marks,NAME_FORMAT,S044,CS201,,,'Aditya Malhotra' written as 'Aditya   Malhotra'
+marks,NAME_FORMAT,S010,HS201,,,'Priya Patel' written as 'PRIYA PATEL'
+marks,NAME_FORMAT,S019,MA201,,,'Reyansh Das' written as 'reyansh das'
+marks,SUBJECT_CODE_FORMAT,S042,HS201,,,'HS201' written as 'hs201'
+marks,SUBJECT_CODE_FORMAT,S045,CS201,,,'CS201' written as 'CS201 '
+marks,SUBJECT_CODE_FORMAT,S028,CS202,,,'CS202' written as ' CS202'
+marks,SUBJECT_CODE_FORMAT,S025,CS202,,,'CS202' written as 'cs202'
+marks,STUDENT_ID_FORMAT,S054,MA201,,,'S054' written as 's054'
+marks,STUDENT_ID_FORMAT,S014,CS201,,,'S014' written as 'S014 '
+marks,STUDENT_ID_FORMAT,S050,CS204,,,'S050' written as ' s050'
+marks,MISSING_VALUE,S051,CS204,,midterm_marks,Mark cell left blank
+marks,MISSING_VALUE,S032,CS201,,assignment_marks,Mark cell left blank
+marks,MISSING_VALUE,S044,CS204,,endsem_marks,Mark cell left blank
+marks,OUT_OF_RANGE,S008,CS204,,endsem_marks,endsem_marks = 55 but maximum is 50
+marks,OUT_OF_RANGE,S031,MA201,,assignment_marks,assignment_marks = 30 but maximum is 20
+marks,UNKNOWN_SUBJECT,S040,XX999,,,Subject code not in subjects.csv
+marks,DUPLICATE_ROW,S033,CS203,,,Exact duplicate row
+marks,DUPLICATE_ROW,S057,CS204,,,Exact duplicate row
+marks,DUPLICATE_ROW,S034,HS201,,,Exact duplicate row
+attendance,MONTH_FORMAT,S032,HS201,2026-10-01,,Month written as '01/10/2026' instead of '2026-10-01'
+attendance,MONTH_FORMAT,S003,CS201,2026-09-01,,Month written as '01/09/2026' instead of '2026-09-01'
+attendance,MONTH_FORMAT,S028,HS201,2026-08-01,,Month written as '01/08/2026' instead of '2026-08-01'
+attendance,MONTH_FORMAT,S009,CS203,2026-11-01,,Month written as '01/11/2026' instead of '2026-11-01'
+attendance,MONTH_FORMAT,S021,CS203,2026-11-01,,Month written as '01/11/2026' instead of '2026-11-01'
+attendance,MONTH_FORMAT,S051,CS202,2026-08-01,,Month written as 'Aug-2026' instead of '2026-08-01'
+attendance,MONTH_FORMAT,S005,HS201,2026-08-01,,Month written as 'Aug-2026' instead of '2026-08-01'
+attendance,MONTH_FORMAT,S015,HS201,2026-08-01,,Month written as 'Aug-2026' instead of '2026-08-01'
+attendance,MONTH_FORMAT,S036,CS204,2026-09-01,,Month written as 'Sep-2026' instead of '2026-09-01'
+attendance,MONTH_FORMAT,S017,MA201,2026-10-01,,Month written as 'Oct-2026' instead of '2026-10-01'
+attendance,ATTENDED_GT_HELD,S022,CS204,2026-10-01,classes_attended,Attended 14 but only 12 classes held
+attendance,ATTENDED_GT_HELD,S002,CS202,2026-10-01,classes_attended,Attended 18 but only 16 classes held
+attendance,ATTENDED_GT_HELD,S055,MA201,2026-10-01,classes_attended,Attended 14 but only 12 classes held
+attendance,DUPLICATE_ROW,S006,MA201,2026-08-01,,Exact duplicate row
+attendance,DUPLICATE_ROW,S040,CS201,2026-09-01,,Exact duplicate row
+attendance,ORPHAN_STUDENT,S999,CS201,2026-08-01,,Student not present in marks sheet
+attendance,ORPHAN_STUDENT,S998,CS202,2026-09-01,,Student not present in marks sheet

@@ -1,0 +1,7 @@
+subject_code,subject_name,credits,max_assignment,max_midterm,max_endsem,max_total,data_source
+CS201,Data Structures,4,20,30,50,100,SYNTHETIC
+CS202,Database Management Systems,4,20,30,50,100,SYNTHETIC
+CS203,Operating Systems,3,20,30,50,100,SYNTHETIC
+MA201,Discrete Mathematics,3,20,30,50,100,SYNTHETIC
+CS204,Computer Organization,3,20,30,50,100,SYNTHETIC
+HS201,Technical Communication,2,20,30,50,100,SYNTHETIC

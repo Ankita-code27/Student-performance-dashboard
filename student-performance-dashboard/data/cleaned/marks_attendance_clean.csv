@@ -1,0 +1,361 @@
+student_id,student_name,section,subject_code,subject_name,credits,assignment_marks,midterm_marks,endsem_marks,assignment_absent,midterm_absent,endsem_absent,needs_review,classes_held,classes_attended,attendance_pct,data_source
+S001,Reyansh Chopra,A,CS201,Data Structures,4,16,23,40,N,N,N,N,64,51,79.69,SYNTHETIC
+S001,Reyansh Chopra,A,CS202,Database Management Systems,4,13,21,35,N,N,N,N,64,47,73.44,SYNTHETIC
+S001,Reyansh Chopra,A,CS203,Operating Systems,3,16,26,39,N,N,N,N,48,41,85.42,SYNTHETIC
+S001,Reyansh Chopra,A,CS204,Computer Organization,3,12,21,32,N,N,N,N,48,42,87.5,SYNTHETIC
+S001,Reyansh Chopra,A,HS201,Technical Communication,2,16,22,44,N,N,N,N,32,25,78.12,SYNTHETIC
+S001,Reyansh Chopra,A,MA201,Discrete Mathematics,3,11,18,33,N,N,N,N,48,36,75.0,SYNTHETIC
+S002,Isha Nair,A,CS201,Data Structures,4,15,23,36,N,N,N,N,64,60,93.75,SYNTHETIC
+S002,Isha Nair,A,CS202,Database Management Systems,4,20,30,48,N,N,N,N,64,56,87.5,SYNTHETIC
+S002,Isha Nair,A,CS203,Operating Systems,3,16,26,43,N,N,N,N,48,44,91.67,SYNTHETIC
+S002,Isha Nair,A,CS204,Computer Organization,3,14,22,36,N,N,N,N,48,45,93.75,SYNTHETIC
+S002,Isha Nair,A,HS201,Technical Communication,2,20,29,50,N,N,N,N,32,26,81.25,SYNTHETIC
+S002,Isha Nair,A,MA201,Discrete Mathematics,3,17,22,39,N,N,N,N,48,41,85.42,SYNTHETIC
+S003,Rohan Mishra,A,CS201,Data Structures,4,11,16,,N,N,Y,N,64,55,85.94,SYNTHETIC
+S003,Rohan Mishra,A,CS202,Database Management Systems,4,14,21,32,N,N,N,N,64,44,68.75,SYNTHETIC
+S003,Rohan Mishra,A,CS203,Operating Systems,3,13,18,36,N,N,N,N,48,38,79.17,SYNTHETIC
+S003,Rohan Mishra,A,CS204,Computer Organization,3,13,18,33,N,N,N,N,48,43,89.58,SYNTHETIC
+S003,Rohan Mishra,A,HS201,Technical Communication,2,14,19,25,N,N,N,N,32,23,71.88,SYNTHETIC
+S003,Rohan Mishra,A,MA201,Discrete Mathematics,3,11,19,30,N,N,N,N,48,36,75.0,SYNTHETIC
+S004,Reyansh Saxena,A,CS201,Data Structures,4,11,16,29,N,N,N,N,64,48,75.0,SYNTHETIC
+S004,Reyansh Saxena,A,CS202,Database Management Systems,4,11,14,24,N,N,N,N,64,43,67.19,SYNTHETIC
+S004,Reyansh Saxena,A,CS203,Operating Systems,3,11,16,27,N,N,N,N,48,41,85.42,SYNTHETIC
+S004,Reyansh Saxena,A,CS204,Computer Organization,3,11,18,30,N,N,N,N,48,39,81.25,SYNTHETIC
+S004,Reyansh Saxena,A,HS201,Technical Communication,2,10,16,28,N,N,N,N,32,26,81.25,SYNTHETIC
+S004,Reyansh Saxena,A,MA201,Discrete Mathematics,3,11,16,28,N,N,N,N,48,37,77.08,SYNTHETIC
+S005,Harsh Malhotra,A,CS201,Data Structures,4,9,13,20,N,N,N,N,64,49,76.56,SYNTHETIC
+S005,Harsh Malhotra,A,CS202,Database Management Systems,4,8,13,20,N,N,N,N,64,50,78.12,SYNTHETIC
+S005,Harsh Malhotra,A,CS203,Operating Systems,3,9,13,24,N,N,N,N,48,37,77.08,SYNTHETIC
+S005,Harsh Malhotra,A,CS204,Computer Organization,3,10,17,28,N,N,N,N,48,38,79.17,SYNTHETIC
+S005,Harsh Malhotra,A,HS201,Technical Communication,2,14,17,32,N,N,N,N,32,25,78.12,SYNTHETIC
+S005,Harsh Malhotra,A,MA201,Discrete Mathematics,3,9,14,23,N,N,N,N,48,36,75.0,SYNTHETIC
+S006,Kabir Tiwari,A,CS201,Data Structures,4,12,20,33,N,N,N,N,64,52,81.25,SYNTHETIC
+S006,Kabir Tiwari,A,CS202,Database Management Systems,4,12,16,27,N,N,N,N,64,51,79.69,SYNTHETIC
+S006,Kabir Tiwari,A,CS203,Operating Systems,3,11,15,28,N,N,N,N,48,35,72.92,SYNTHETIC
+S006,Kabir Tiwari,A,CS204,Computer Organization,3,10,14,27,N,N,N,N,48,36,75.0,SYNTHETIC
+S006,Kabir Tiwari,A,HS201,Technical Communication,2,14,18,34,N,N,N,N,32,29,90.62,SYNTHETIC
+S006,Kabir Tiwari,A,MA201,Discrete Mathematics,3,12,16,26,N,N,N,N,48,42,87.5,SYNTHETIC
+S007,Rohan Tiwari,A,CS201,Data Structures,4,5,10,16,N,N,N,N,64,52,81.25,SYNTHETIC
+S007,Rohan Tiwari,A,CS202,Database Management Systems,4,6,10,20,N,N,N,N,64,49,76.56,SYNTHETIC
+S007,Rohan Tiwari,A,CS203,Operating Systems,3,10,15,22,N,N,N,N,48,37,77.08,SYNTHETIC
+S007,Rohan Tiwari,A,CS204,Computer Organization,3,9,17,29,N,N,N,N,48,36,75.0,SYNTHETIC
+S007,Rohan Tiwari,A,HS201,Technical Communication,2,9,12,27,N,N,N,N,32,25,78.12,SYNTHETIC
+S007,Rohan Tiwari,A,MA201,Discrete Mathematics,3,9,14,23,N,N,N,N,48,34,70.83,SYNTHETIC
+S008,Riya Bose,A,CS201,Data Structures,4,12,18,30,N,N,N,N,64,55,85.94,SYNTHETIC
+S008,Riya Bose,A,CS202,Database Management Systems,4,10,13,25,N,N,N,N,64,48,75.0,SYNTHETIC
+S008,Riya Bose,A,CS203,Operating Systems,3,10,14,24,N,N,N,N,48,39,81.25,SYNTHETIC
+S008,Riya Bose,A,CS204,Computer Organization,3,10,15,23,N,N,N,N,48,38,79.17,SYNTHETIC
+S008,Riya Bose,A,HS201,Technical Communication,2,13,17,31,N,N,N,N,32,27,84.38,SYNTHETIC
+S008,Riya Bose,A,MA201,Discrete Mathematics,3,15,22,37,N,N,N,N,48,38,79.17,SYNTHETIC
+S009,Navya Saxena,A,CS201,Data Structures,4,15,24,37,N,N,N,N,64,63,98.44,SYNTHETIC
+S009,Navya Saxena,A,CS202,Database Management Systems,4,17,25,41,N,N,N,N,64,62,96.88,SYNTHETIC
+S009,Navya Saxena,A,CS203,Operating Systems,3,18,25,42,N,N,N,N,48,47,97.92,SYNTHETIC
+S009,Navya Saxena,A,CS204,Computer Organization,3,16,25,41,N,N,N,N,48,45,93.75,SYNTHETIC
+S009,Navya Saxena,A,HS201,Technical Communication,2,19,29,49,N,N,N,N,32,32,100.0,SYNTHETIC
+S009,Navya Saxena,A,MA201,Discrete Mathematics,3,17,25,42,N,N,N,N,48,47,97.92,SYNTHETIC
+S010,Priya Patel,A,CS201,Data Structures,4,9,14,26,N,N,N,N,64,43,67.19,SYNTHETIC
+S010,Priya Patel,A,CS202,Database Management Systems,4,10,12,26,N,N,N,N,64,52,81.25,SYNTHETIC
+S010,Priya Patel,A,CS203,Operating Systems,3,12,18,29,N,N,N,N,48,39,81.25,SYNTHETIC
+S010,Priya Patel,A,CS204,Computer Organization,3,12,21,36,N,N,N,N,48,27,56.25,SYNTHETIC
+S010,Priya Patel,A,HS201,Technical Communication,2,13,21,29,N,N,N,N,32,19,59.38,SYNTHETIC
+S010,Priya Patel,A,MA201,Discrete Mathematics,3,12,16,23,N,N,N,N,48,36,75.0,SYNTHETIC
+S011,Aadhya Khanna,A,CS201,Data Structures,4,15,20,40,N,N,N,N,64,54,84.38,SYNTHETIC
+S011,Aadhya Khanna,A,CS202,Database Management Systems,4,13,20,35,N,N,N,N,64,60,93.75,SYNTHETIC
+S011,Aadhya Khanna,A,CS203,Operating Systems,3,13,20,30,N,N,N,N,48,46,95.83,SYNTHETIC
+S011,Aadhya Khanna,A,CS204,Computer Organization,3,17,25,41,N,N,N,N,48,45,93.75,SYNTHETIC
+S011,Aadhya Khanna,A,HS201,Technical Communication,2,16,24,41,N,N,N,N,32,25,78.12,SYNTHETIC
+S011,Aadhya Khanna,A,MA201,Discrete Mathematics,3,12,19,32,N,N,N,N,48,45,93.75,SYNTHETIC
+S012,Aditya Bose,A,CS201,Data Structures,4,8,12,20,N,N,N,N,64,45,70.31,SYNTHETIC
+S012,Aditya Bose,A,CS202,Database Management Systems,4,9,15,26,N,N,N,N,64,50,78.12,SYNTHETIC
+S012,Aditya Bose,A,CS203,Operating Systems,3,11,13,23,N,N,N,N,48,40,83.33,SYNTHETIC
+S012,Aditya Bose,A,CS204,Computer Organization,3,9,12,19,N,N,N,N,48,39,81.25,SYNTHETIC
+S012,Aditya Bose,A,HS201,Technical Communication,2,8,13,23,N,N,N,N,32,27,84.38,SYNTHETIC
+S012,Aditya Bose,A,MA201,Discrete Mathematics,3,12,18,28,N,N,N,N,48,32,66.67,SYNTHETIC
+S013,Riya Khanna,A,CS201,Data Structures,4,15,23,34,N,N,N,N,64,57,89.06,SYNTHETIC
+S013,Riya Khanna,A,CS202,Database Management Systems,4,12,18,35,N,N,N,N,64,58,90.62,SYNTHETIC
+S013,Riya Khanna,A,CS203,Operating Systems,3,14,19,34,N,N,N,N,48,43,89.58,SYNTHETIC
+S013,Riya Khanna,A,CS204,Computer Organization,3,17,23,40,N,N,N,N,48,40,83.33,SYNTHETIC
+S013,Riya Khanna,A,HS201,Technical Communication,2,12,17,32,N,N,N,N,32,28,87.5,SYNTHETIC
+S013,Riya Khanna,A,MA201,Discrete Mathematics,3,15,23,35,N,N,N,N,48,46,95.83,SYNTHETIC
+S014,Ananya Chopra,A,CS201,Data Structures,4,13,19,29,N,N,N,N,64,48,75.0,SYNTHETIC
+S014,Ananya Chopra,A,CS202,Database Management Systems,4,9,13,22,N,N,N,N,64,43,67.19,SYNTHETIC
+S014,Ananya Chopra,A,CS203,Operating Systems,3,5,6,,N,N,Y,N,48,32,66.67,SYNTHETIC
+S014,Ananya Chopra,A,CS204,Computer Organization,3,8,11,21,N,N,N,N,48,43,89.58,SYNTHETIC
+S014,Ananya Chopra,A,HS201,Technical Communication,2,8,11,18,N,N,N,N,32,22,68.75,SYNTHETIC
+S014,Ananya Chopra,A,MA201,Discrete Mathematics,3,9,13,19,N,N,N,N,48,34,70.83,SYNTHETIC
+S015,Pooja Iyer,A,CS201,Data Structures,4,12,15,26,N,N,N,N,64,53,82.81,SYNTHETIC
+S015,Pooja Iyer,A,CS202,Database Management Systems,4,11,16,31,N,N,N,N,64,59,92.19,SYNTHETIC
+S015,Pooja Iyer,A,CS203,Operating Systems,3,11,15,29,N,N,N,N,48,40,83.33,SYNTHETIC
+S015,Pooja Iyer,A,CS204,Computer Organization,3,12,17,28,N,N,N,N,48,41,85.42,SYNTHETIC
+S015,Pooja Iyer,A,HS201,Technical Communication,2,14,18,32,N,N,N,N,32,30,93.75,SYNTHETIC
+S015,Pooja Iyer,A,MA201,Discrete Mathematics,3,13,17,30,N,N,N,N,48,36,75.0,SYNTHETIC
+S016,Saanvi Malhotra,A,CS201,Data Structures,4,17,28,42,N,N,N,N,64,58,90.62,SYNTHETIC
+S016,Saanvi Malhotra,A,CS202,Database Management Systems,4,20,30,47,N,N,N,N,64,54,84.38,SYNTHETIC
+S016,Saanvi Malhotra,A,CS203,Operating Systems,3,20,30,48,N,N,N,N,48,40,83.33,SYNTHETIC
+S016,Saanvi Malhotra,A,CS204,Computer Organization,3,20,26,48,N,N,N,N,48,37,77.08,SYNTHETIC
+S016,Saanvi Malhotra,A,HS201,Technical Communication,2,18,29,49,N,N,N,N,32,27,84.38,SYNTHETIC
+S016,Saanvi Malhotra,A,MA201,Discrete Mathematics,3,18,26,42,N,N,N,N,48,45,93.75,SYNTHETIC
+S017,Aditya Singh,A,CS201,Data Structures,4,12,17,29,N,N,N,N,64,55,85.94,SYNTHETIC
+S017,Aditya Singh,A,CS202,Database Management Systems,4,13,16,32,N,N,N,N,64,48,75.0,SYNTHETIC
+S017,Aditya Singh,A,CS203,Operating Systems,3,13,23,33,N,N,N,N,48,40,83.33,SYNTHETIC
+S017,Aditya Singh,A,CS204,Computer Organization,3,13,18,32,N,N,N,N,48,39,81.25,SYNTHETIC
+S017,Aditya Singh,A,HS201,Technical Communication,2,12,17,28,N,N,N,N,32,23,71.88,SYNTHETIC
+S017,Aditya Singh,A,MA201,Discrete Mathematics,3,12,17,27,N,N,N,N,48,44,91.67,SYNTHETIC
+S018,Kiara Mehta,A,CS201,Data Structures,4,17,26,48,N,N,N,N,64,51,79.69,SYNTHETIC
+S018,Kiara Mehta,A,CS202,Database Management Systems,4,10,15,25,N,N,N,N,64,44,68.75,SYNTHETIC
+S018,Kiara Mehta,A,CS203,Operating Systems,3,17,27,43,N,N,N,N,48,27,56.25,SYNTHETIC
+S018,Kiara Mehta,A,CS204,Computer Organization,3,14,23,40,N,N,N,N,48,30,62.5,SYNTHETIC
+S018,Kiara Mehta,A,HS201,Technical Communication,2,18,27,39,N,N,N,N,32,19,59.38,SYNTHETIC
+S018,Kiara Mehta,A,MA201,Discrete Mathematics,3,17,25,41,N,N,N,N,48,38,79.17,SYNTHETIC
+S019,Reyansh Das,A,CS201,Data Structures,4,12,16,29,N,N,N,N,64,57,89.06,SYNTHETIC
+S019,Reyansh Das,A,CS202,Database Management Systems,4,12,18,32,N,N,N,N,64,56,87.5,SYNTHETIC
+S019,Reyansh Das,A,CS203,Operating Systems,3,13,21,40,N,N,N,N,48,47,97.92,SYNTHETIC
+S019,Reyansh Das,A,CS204,Computer Organization,3,16,24,39,N,N,N,N,48,37,77.08,SYNTHETIC
+S019,Reyansh Das,A,HS201,Technical Communication,2,16,24,40,N,N,N,N,32,30,93.75,SYNTHETIC
+S019,Reyansh Das,A,MA201,Discrete Mathematics,3,14,23,43,N,N,N,N,48,41,85.42,SYNTHETIC
+S020,Aadhya Kumar,A,CS201,Data Structures,4,13,18,32,N,N,N,N,64,49,76.56,SYNTHETIC
+S020,Aadhya Kumar,A,CS202,Database Management Systems,4,13,19,33,N,N,N,N,64,52,81.25,SYNTHETIC
+S020,Aadhya Kumar,A,CS203,Operating Systems,3,12,17,30,N,N,N,N,48,40,83.33,SYNTHETIC
+S020,Aadhya Kumar,A,CS204,Computer Organization,3,11,19,32,N,N,N,N,48,41,85.42,SYNTHETIC
+S020,Aadhya Kumar,A,HS201,Technical Communication,2,11,16,31,N,N,N,N,32,28,87.5,SYNTHETIC
+S020,Aadhya Kumar,A,MA201,Discrete Mathematics,3,13,17,35,N,N,N,N,48,38,79.17,SYNTHETIC
+S021,Reyansh Reddy,A,CS201,Data Structures,4,12,20,33,N,N,N,N,64,54,84.38,SYNTHETIC
+S021,Reyansh Reddy,A,CS202,Database Management Systems,4,12,15,27,N,N,N,N,64,49,76.56,SYNTHETIC
+S021,Reyansh Reddy,A,CS203,Operating Systems,3,12,20,30,N,N,N,N,48,42,87.5,SYNTHETIC
+S021,Reyansh Reddy,A,CS204,Computer Organization,3,14,22,39,N,N,N,N,48,38,79.17,SYNTHETIC
+S021,Reyansh Reddy,A,HS201,Technical Communication,2,11,19,32,N,N,N,N,32,20,62.5,SYNTHETIC
+S021,Reyansh Reddy,A,MA201,Discrete Mathematics,3,11,17,28,N,N,N,N,48,42,87.5,SYNTHETIC
+S022,Siddharth Singh,A,CS201,Data Structures,4,17,25,39,N,N,N,N,64,46,71.88,SYNTHETIC
+S022,Siddharth Singh,A,CS202,Database Management Systems,4,16,24,42,N,N,N,N,64,48,75.0,SYNTHETIC
+S022,Siddharth Singh,A,CS203,Operating Systems,3,19,27,49,N,N,N,N,48,34,70.83,SYNTHETIC
+S022,Siddharth Singh,A,CS204,Computer Organization,3,19,27,46,N,N,N,N,48,29,60.42,SYNTHETIC
+S022,Siddharth Singh,A,HS201,Technical Communication,2,17,26,42,N,N,N,N,32,23,71.88,SYNTHETIC
+S022,Siddharth Singh,A,MA201,Discrete Mathematics,3,18,25,43,N,N,N,N,48,42,87.5,SYNTHETIC
+S023,Riya Tiwari,A,CS201,Data Structures,4,11,16,24,N,N,N,N,64,48,75.0,SYNTHETIC
+S023,Riya Tiwari,A,CS202,Database Management Systems,4,11,14,29,N,N,N,N,64,49,76.56,SYNTHETIC
+S023,Riya Tiwari,A,CS203,Operating Systems,3,14,19,30,N,N,N,N,48,35,72.92,SYNTHETIC
+S023,Riya Tiwari,A,CS204,Computer Organization,3,11,18,28,N,N,N,N,48,37,77.08,SYNTHETIC
+S023,Riya Tiwari,A,HS201,Technical Communication,2,11,19,31,N,N,N,N,32,25,78.12,SYNTHETIC
+S023,Riya Tiwari,A,MA201,Discrete Mathematics,3,12,21,33,N,N,N,N,48,37,77.08,SYNTHETIC
+S024,Saanvi Saxena,A,CS201,Data Structures,4,19,25,43,N,N,N,N,64,58,90.62,SYNTHETIC
+S024,Saanvi Saxena,A,CS202,Database Management Systems,4,18,24,46,N,N,N,N,64,58,90.62,SYNTHETIC
+S024,Saanvi Saxena,A,CS203,Operating Systems,3,19,29,47,N,N,N,N,48,40,83.33,SYNTHETIC
+S024,Saanvi Saxena,A,CS204,Computer Organization,3,19,30,50,N,N,N,N,48,42,87.5,SYNTHETIC
+S024,Saanvi Saxena,A,HS201,Technical Communication,2,20,28,47,N,N,N,N,32,25,78.12,SYNTHETIC
+S024,Saanvi Saxena,A,MA201,Discrete Mathematics,3,20,28,46,N,N,N,N,48,45,93.75,SYNTHETIC
+S025,Dhruv Tiwari,A,CS201,Data Structures,4,10,16,26,N,N,N,N,64,48,75.0,SYNTHETIC
+S025,Dhruv Tiwari,A,CS202,Database Management Systems,4,11,17,23,N,N,N,N,64,52,81.25,SYNTHETIC
+S025,Dhruv Tiwari,A,CS203,Operating Systems,3,10,16,25,N,N,N,N,48,35,72.92,SYNTHETIC
+S025,Dhruv Tiwari,A,CS204,Computer Organization,3,14,21,32,N,N,N,N,48,26,54.17,SYNTHETIC
+S025,Dhruv Tiwari,A,HS201,Technical Communication,2,9,15,28,N,N,N,N,32,25,78.12,SYNTHETIC
+S025,Dhruv Tiwari,A,MA201,Discrete Mathematics,3,12,19,35,N,N,N,N,48,33,68.75,SYNTHETIC
+S026,Myra Bose,A,CS201,Data Structures,4,13,17,28,N,N,N,N,64,50,78.12,SYNTHETIC
+S026,Myra Bose,A,CS202,Database Management Systems,4,14,21,40,N,N,N,N,64,56,87.5,SYNTHETIC
+S026,Myra Bose,A,CS203,Operating Systems,3,13,20,35,N,N,N,N,48,44,91.67,SYNTHETIC
+S026,Myra Bose,A,CS204,Computer Organization,3,10,16,27,N,N,N,N,48,39,81.25,SYNTHETIC
+S026,Myra Bose,A,HS201,Technical Communication,2,15,20,37,N,N,N,N,32,23,71.88,SYNTHETIC
+S026,Myra Bose,A,MA201,Discrete Mathematics,3,12,20,30,N,N,N,N,48,32,66.67,SYNTHETIC
+S027,Kabir Sharma,A,CS201,Data Structures,4,15,19,39,N,N,N,N,64,52,81.25,SYNTHETIC
+S027,Kabir Sharma,A,CS202,Database Management Systems,4,16,23,35,N,N,N,N,64,54,84.38,SYNTHETIC
+S027,Kabir Sharma,A,CS203,Operating Systems,3,14,21,32,N,N,N,N,48,37,77.08,SYNTHETIC
+S027,Kabir Sharma,A,CS204,Computer Organization,3,15,22,33,N,N,N,N,48,36,75.0,SYNTHETIC
+S027,Kabir Sharma,A,HS201,Technical Communication,2,14,24,37,N,N,N,N,32,24,75.0,SYNTHETIC
+S027,Kabir Sharma,A,MA201,Discrete Mathematics,3,8,12,19,N,N,N,N,48,34,70.83,SYNTHETIC
+S028,Sneha Das,A,CS201,Data Structures,4,14,22,34,N,N,N,N,64,51,79.69,SYNTHETIC
+S028,Sneha Das,A,CS202,Database Management Systems,4,16,23,44,N,N,N,N,64,57,89.06,SYNTHETIC
+S028,Sneha Das,A,CS203,Operating Systems,3,15,22,32,N,N,N,N,48,39,81.25,SYNTHETIC
+S028,Sneha Das,A,CS204,Computer Organization,3,13,21,36,N,N,N,N,48,36,75.0,SYNTHETIC
+S028,Sneha Das,A,HS201,Technical Communication,2,13,20,30,N,N,N,N,32,27,84.38,SYNTHETIC
+S028,Sneha Das,A,MA201,Discrete Mathematics,3,14,20,34,N,N,N,N,48,36,75.0,SYNTHETIC
+S029,Pooja Sharma,A,CS201,Data Structures,4,11,17,27,N,N,N,N,64,53,82.81,SYNTHETIC
+S029,Pooja Sharma,A,CS202,Database Management Systems,4,11,17,26,N,N,N,N,64,54,84.38,SYNTHETIC
+S029,Pooja Sharma,A,CS203,Operating Systems,3,10,15,27,N,N,N,N,48,42,87.5,SYNTHETIC
+S029,Pooja Sharma,A,CS204,Computer Organization,3,8,14,22,N,N,N,N,48,42,87.5,SYNTHETIC
+S029,Pooja Sharma,A,HS201,Technical Communication,2,10,14,19,N,N,N,N,32,24,75.0,SYNTHETIC
+S029,Pooja Sharma,A,MA201,Discrete Mathematics,3,9,15,25,N,N,N,N,48,41,85.42,SYNTHETIC
+S030,Ishaan Rao,A,CS201,Data Structures,4,9,17,26,N,N,N,N,64,63,98.44,SYNTHETIC
+S030,Ishaan Rao,A,CS202,Database Management Systems,4,10,15,28,N,N,N,N,64,61,95.31,SYNTHETIC
+S030,Ishaan Rao,A,CS203,Operating Systems,3,9,13,22,N,N,N,N,48,46,95.83,SYNTHETIC
+S030,Ishaan Rao,A,CS204,Computer Organization,3,12,17,28,N,N,N,N,48,46,95.83,SYNTHETIC
+S030,Ishaan Rao,A,HS201,Technical Communication,2,10,12,23,N,N,N,N,32,31,96.88,SYNTHETIC
+S030,Ishaan Rao,A,MA201,Discrete Mathematics,3,10,15,24,N,N,N,N,48,45,93.75,SYNTHETIC
+S031,Ananya Singh,B,CS201,Data Structures,4,11,18,29,N,N,N,N,64,52,81.25,SYNTHETIC
+S031,Ananya Singh,B,CS202,Database Management Systems,4,14,21,33,N,N,N,N,64,53,82.81,SYNTHETIC
+S031,Ananya Singh,B,CS203,Operating Systems,3,16,22,33,N,N,N,N,48,37,77.08,SYNTHETIC
+S031,Ananya Singh,B,CS204,Computer Organization,3,11,17,30,N,N,N,N,48,35,72.92,SYNTHETIC
+S031,Ananya Singh,B,HS201,Technical Communication,2,13,23,32,N,N,N,N,32,27,84.38,SYNTHETIC
+S031,Ananya Singh,B,MA201,Discrete Mathematics,3,13,23,38,N,N,N,N,48,33,68.75,SYNTHETIC
+S032,Varun Chopra,B,CS201,Data Structures,4,12,19,31,N,N,N,N,64,57,89.06,SYNTHETIC
+S032,Varun Chopra,B,CS202,Database Management Systems,4,12,20,26,N,N,N,N,64,48,75.0,SYNTHETIC
+S032,Varun Chopra,B,CS203,Operating Systems,3,8,15,20,N,N,N,N,48,32,66.67,SYNTHETIC
+S032,Varun Chopra,B,CS204,Computer Organization,3,11,16,27,N,N,N,N,48,39,81.25,SYNTHETIC
+S032,Varun Chopra,B,HS201,Technical Communication,2,14,20,36,N,N,N,N,32,24,75.0,SYNTHETIC
+S032,Varun Chopra,B,MA201,Discrete Mathematics,3,14,23,33,N,N,N,N,48,34,70.83,SYNTHETIC
+S033,Dhruv Khanna,B,CS201,Data Structures,4,13,18,34,N,N,N,N,64,54,84.38,SYNTHETIC
+S033,Dhruv Khanna,B,CS202,Database Management Systems,4,18,24,43,N,N,N,N,64,59,92.19,SYNTHETIC
+S033,Dhruv Khanna,B,CS203,Operating Systems,3,18,24,40,N,N,N,N,48,41,85.42,SYNTHETIC
+S033,Dhruv Khanna,B,CS204,Computer Organization,3,12,19,32,N,N,N,N,48,44,91.67,SYNTHETIC
+S033,Dhruv Khanna,B,HS201,Technical Communication,2,13,19,31,N,N,N,N,32,31,96.88,SYNTHETIC
+S033,Dhruv Khanna,B,MA201,Discrete Mathematics,3,17,24,42,N,N,N,N,48,41,85.42,SYNTHETIC
+S034,Riya Nair,B,CS201,Data Structures,4,15,24,43,N,N,N,N,64,57,89.06,SYNTHETIC
+S034,Riya Nair,B,CS202,Database Management Systems,4,15,23,38,N,N,N,N,64,52,81.25,SYNTHETIC
+S034,Riya Nair,B,CS203,Operating Systems,3,16,25,36,N,N,N,N,48,40,83.33,SYNTHETIC
+S034,Riya Nair,B,CS204,Computer Organization,3,15,21,34,N,N,N,N,48,44,91.67,SYNTHETIC
+S034,Riya Nair,B,HS201,Technical Communication,2,12,18,29,N,N,N,N,32,31,96.88,SYNTHETIC
+S034,Riya Nair,B,MA201,Discrete Mathematics,3,19,26,42,N,N,N,N,48,43,89.58,SYNTHETIC
+S035,Dhruv Malhotra,B,CS201,Data Structures,4,7,11,16,N,N,N,N,64,32,50.0,SYNTHETIC
+S035,Dhruv Malhotra,B,CS202,Database Management Systems,4,7,9,15,N,N,N,N,64,37,57.81,SYNTHETIC
+S035,Dhruv Malhotra,B,CS203,Operating Systems,3,6,10,15,N,N,N,N,48,31,64.58,SYNTHETIC
+S035,Dhruv Malhotra,B,CS204,Computer Organization,3,6,8,17,N,N,N,N,48,34,70.83,SYNTHETIC
+S035,Dhruv Malhotra,B,HS201,Technical Communication,2,8,12,17,N,N,N,N,32,18,56.25,SYNTHETIC
+S035,Dhruv Malhotra,B,MA201,Discrete Mathematics,3,7,8,18,N,N,N,N,48,24,50.0,SYNTHETIC
+S036,Aarav Khanna,B,CS201,Data Structures,4,9,12,22,N,N,N,N,64,43,67.19,SYNTHETIC
+S036,Aarav Khanna,B,CS202,Database Management Systems,4,9,11,23,N,N,N,N,64,40,62.5,SYNTHETIC
+S036,Aarav Khanna,B,CS203,Operating Systems,3,7,12,23,N,N,N,N,48,35,72.92,SYNTHETIC
+S036,Aarav Khanna,B,CS204,Computer Organization,3,11,15,24,N,N,N,N,48,34,70.83,SYNTHETIC
+S036,Aarav Khanna,B,HS201,Technical Communication,2,8,10,20,N,N,N,N,32,18,56.25,SYNTHETIC
+S036,Aarav Khanna,B,MA201,Discrete Mathematics,3,6,10,14,N,N,N,N,48,29,60.42,SYNTHETIC
+S037,Neha Chopra,B,CS201,Data Structures,4,7,10,14,N,N,N,N,64,51,79.69,SYNTHETIC
+S037,Neha Chopra,B,CS202,Database Management Systems,4,7,14,16,N,N,N,N,64,48,75.0,SYNTHETIC
+S037,Neha Chopra,B,CS203,Operating Systems,3,9,14,26,N,N,N,N,48,45,93.75,SYNTHETIC
+S037,Neha Chopra,B,CS204,Computer Organization,3,7,9,17,N,N,N,N,48,39,81.25,SYNTHETIC
+S037,Neha Chopra,B,HS201,Technical Communication,2,11,17,24,N,N,N,N,32,27,84.38,SYNTHETIC
+S037,Neha Chopra,B,MA201,Discrete Mathematics,3,10,15,26,N,N,N,N,48,38,79.17,SYNTHETIC
+S038,Reyansh Mishra,B,CS201,Data Structures,4,14,21,38,N,N,N,N,64,54,84.38,SYNTHETIC
+S038,Reyansh Mishra,B,CS202,Database Management Systems,4,12,18,32,N,N,N,N,64,57,89.06,SYNTHETIC
+S038,Reyansh Mishra,B,CS203,Operating Systems,3,14,23,33,N,N,N,N,48,41,85.42,SYNTHETIC
+S038,Reyansh Mishra,B,CS204,Computer Organization,3,14,21,36,N,N,N,N,48,46,95.83,SYNTHETIC
+S038,Reyansh Mishra,B,HS201,Technical Communication,2,15,23,34,N,N,N,N,32,29,90.62,SYNTHETIC
+S038,Reyansh Mishra,B,MA201,Discrete Mathematics,3,13,18,29,N,N,N,N,48,45,93.75,SYNTHETIC
+S039,Navya Nair,B,CS201,Data Structures,4,19,28,47,N,N,N,N,64,63,98.44,SYNTHETIC
+S039,Navya Nair,B,CS202,Database Management Systems,4,19,28,50,N,N,N,N,64,61,95.31,SYNTHETIC
+S039,Navya Nair,B,CS203,Operating Systems,3,19,29,50,N,N,N,N,48,48,100.0,SYNTHETIC
+S039,Navya Nair,B,CS204,Computer Organization,3,19,29,50,N,N,N,N,48,47,97.92,SYNTHETIC
+S039,Navya Nair,B,HS201,Technical Communication,2,17,27,44,N,N,N,N,32,30,93.75,SYNTHETIC
+S039,Navya Nair,B,MA201,Discrete Mathematics,3,20,29,50,N,N,N,N,48,46,95.83,SYNTHETIC
+S040,Sneha Mishra,B,CS201,Data Structures,4,12,20,34,N,N,N,N,64,52,81.25,SYNTHETIC
+S040,Sneha Mishra,B,CS202,Database Management Systems,4,13,17,34,N,N,N,N,64,54,84.38,SYNTHETIC
+S040,Sneha Mishra,B,CS203,Operating Systems,3,13,18,32,N,N,N,N,48,32,66.67,SYNTHETIC
+S040,Sneha Mishra,B,CS204,Computer Organization,3,10,,23,N,Y,N,N,48,36,75.0,SYNTHETIC
+S040,Sneha Mishra,B,HS201,Technical Communication,2,12,16,32,N,N,N,N,32,25,78.12,SYNTHETIC
+S040,Sneha Mishra,B,MA201,Discrete Mathematics,3,14,21,35,N,N,N,N,48,45,93.75,SYNTHETIC
+S041,Karan Verma,B,CS201,Data Structures,4,12,18,29,N,N,N,N,64,62,96.88,SYNTHETIC
+S041,Karan Verma,B,CS202,Database Management Systems,4,15,22,34,N,N,N,N,64,58,90.62,SYNTHETIC
+S041,Karan Verma,B,CS203,Operating Systems,3,13,19,36,N,N,N,N,48,43,89.58,SYNTHETIC
+S041,Karan Verma,B,CS204,Computer Organization,3,14,21,35,N,N,N,N,48,47,97.92,SYNTHETIC
+S041,Karan Verma,B,HS201,Technical Communication,2,13,21,33,N,N,N,N,32,30,93.75,SYNTHETIC
+S041,Karan Verma,B,MA201,Discrete Mathematics,3,12,19,28,N,N,N,N,48,39,81.25,SYNTHETIC
+S042,Sneha Sharma,B,CS201,Data Structures,4,10,16,27,N,N,N,N,64,46,71.88,SYNTHETIC
+S042,Sneha Sharma,B,CS202,Database Management Systems,4,,13,28,Y,N,N,N,64,44,68.75,SYNTHETIC
+S042,Sneha Sharma,B,CS203,Operating Systems,3,8,13,19,N,N,N,N,48,34,70.83,SYNTHETIC
+S042,Sneha Sharma,B,CS204,Computer Organization,3,10,16,30,N,N,N,N,48,30,62.5,SYNTHETIC
+S042,Sneha Sharma,B,HS201,Technical Communication,2,11,16,28,N,N,N,N,32,22,68.75,SYNTHETIC
+S042,Sneha Sharma,B,MA201,Discrete Mathematics,3,10,16,24,N,N,N,N,48,37,77.08,SYNTHETIC
+S043,Aarav Joshi,B,CS201,Data Structures,4,9,15,25,N,N,N,N,64,44,68.75,SYNTHETIC
+S043,Aarav Joshi,B,CS202,Database Management Systems,4,11,16,26,N,N,N,N,64,53,82.81,SYNTHETIC
+S043,Aarav Joshi,B,CS203,Operating Systems,3,9,12,23,N,N,N,N,48,37,77.08,SYNTHETIC
+S043,Aarav Joshi,B,CS204,Computer Organization,3,8,12,19,N,N,N,N,48,36,75.0,SYNTHETIC
+S043,Aarav Joshi,B,HS201,Technical Communication,2,9,12,22,N,N,N,N,32,21,65.62,SYNTHETIC
+S043,Aarav Joshi,B,MA201,Discrete Mathematics,3,12,16,28,N,N,N,N,48,37,77.08,SYNTHETIC
+S044,Aditya Malhotra,B,CS201,Data Structures,4,7,11,18,N,N,N,N,64,31,48.44,SYNTHETIC
+S044,Aditya Malhotra,B,CS202,Database Management Systems,4,7,10,14,N,N,N,N,64,41,64.06,SYNTHETIC
+S044,Aditya Malhotra,B,CS203,Operating Systems,3,7,8,17,N,N,N,N,48,26,54.17,SYNTHETIC
+S044,Aditya Malhotra,B,CS204,Computer Organization,3,7,12,15,N,N,N,N,48,27,56.25,SYNTHETIC
+S044,Aditya Malhotra,B,HS201,Technical Communication,2,7,10,22,N,N,N,N,32,13,40.62,SYNTHETIC
+S044,Aditya Malhotra,B,MA201,Discrete Mathematics,3,6,8,16,N,N,N,N,48,30,62.5,SYNTHETIC
+S045,Kabir Joshi,B,CS201,Data Structures,4,14,21,35,N,N,N,N,64,53,82.81,SYNTHETIC
+S045,Kabir Joshi,B,CS202,Database Management Systems,4,16,24,40,N,N,N,N,64,60,93.75,SYNTHETIC
+S045,Kabir Joshi,B,CS203,Operating Systems,3,12,19,33,N,N,N,N,48,41,85.42,SYNTHETIC
+S045,Kabir Joshi,B,CS204,Computer Organization,3,15,18,37,N,N,N,N,48,43,89.58,SYNTHETIC
+S045,Kabir Joshi,B,HS201,Technical Communication,2,12,18,31,N,N,N,N,32,28,87.5,SYNTHETIC
+S045,Kabir Joshi,B,MA201,Discrete Mathematics,3,14,19,33,N,N,N,N,48,43,89.58,SYNTHETIC
+S046,Neha Joshi,B,CS201,Data Structures,4,16,25,46,N,N,N,N,64,55,85.94,SYNTHETIC
+S046,Neha Joshi,B,CS202,Database Management Systems,4,17,26,44,N,N,N,N,64,57,89.06,SYNTHETIC
+S046,Neha Joshi,B,CS203,Operating Systems,3,16,22,34,N,N,N,N,48,41,85.42,SYNTHETIC
+S046,Neha Joshi,B,CS204,Computer Organization,3,13,21,36,N,N,N,N,48,40,83.33,SYNTHETIC
+S046,Neha Joshi,B,HS201,Technical Communication,2,20,24,40,N,N,N,N,32,29,90.62,SYNTHETIC
+S046,Neha Joshi,B,MA201,Discrete Mathematics,3,20,30,46,N,N,N,N,48,43,89.58,SYNTHETIC
+S047,Riya Gupta,B,CS201,Data Structures,4,13,21,33,N,N,N,N,64,46,71.88,SYNTHETIC
+S047,Riya Gupta,B,CS202,Database Management Systems,4,12,18,29,N,N,N,N,64,53,82.81,SYNTHETIC
+S047,Riya Gupta,B,CS203,Operating Systems,3,14,22,33,N,N,N,N,48,41,85.42,SYNTHETIC
+S047,Riya Gupta,B,CS204,Computer Organization,3,11,15,26,N,N,N,N,48,35,72.92,SYNTHETIC
+S047,Riya Gupta,B,HS201,Technical Communication,2,13,19,32,N,N,N,N,32,29,90.62,SYNTHETIC
+S047,Riya Gupta,B,MA201,Discrete Mathematics,3,12,17,28,N,N,N,N,48,34,70.83,SYNTHETIC
+S048,Reyansh Kumar,B,CS201,Data Structures,4,19,25,45,N,N,N,N,64,59,92.19,SYNTHETIC
+S048,Reyansh Kumar,B,CS202,Database Management Systems,4,17,21,39,N,N,N,N,64,60,93.75,SYNTHETIC
+S048,Reyansh Kumar,B,CS203,Operating Systems,3,16,26,43,N,N,N,N,48,44,91.67,SYNTHETIC
+S048,Reyansh Kumar,B,CS204,Computer Organization,3,16,24,39,N,N,N,N,48,42,87.5,SYNTHETIC
+S048,Reyansh Kumar,B,HS201,Technical Communication,2,17,29,42,N,N,N,N,32,28,87.5,SYNTHETIC
+S048,Reyansh Kumar,B,MA201,Discrete Mathematics,3,16,24,38,N,N,N,N,48,43,89.58,SYNTHETIC
+S049,Varun Joshi,B,CS201,Data Structures,4,14,21,39,N,N,N,N,64,53,82.81,SYNTHETIC
+S049,Varun Joshi,B,CS202,Database Management Systems,4,17,24,40,N,N,N,N,64,52,81.25,SYNTHETIC
+S049,Varun Joshi,B,CS203,Operating Systems,3,13,18,31,N,N,N,N,48,42,87.5,SYNTHETIC
+S049,Varun Joshi,B,CS204,Computer Organization,3,14,22,40,N,N,N,N,48,42,87.5,SYNTHETIC
+S049,Varun Joshi,B,HS201,Technical Communication,2,15,22,34,N,N,N,N,32,28,87.5,SYNTHETIC
+S049,Varun Joshi,B,MA201,Discrete Mathematics,3,15,21,35,N,N,N,N,48,45,93.75,SYNTHETIC
+S050,Karan Mishra,B,CS201,Data Structures,4,12,14,29,N,N,N,N,64,53,82.81,SYNTHETIC
+S050,Karan Mishra,B,CS202,Database Management Systems,4,13,19,32,N,N,N,N,64,55,85.94,SYNTHETIC
+S050,Karan Mishra,B,CS203,Operating Systems,3,15,20,35,N,N,N,N,48,38,79.17,SYNTHETIC
+S050,Karan Mishra,B,CS204,Computer Organization,3,9,16,26,N,N,N,N,48,36,75.0,SYNTHETIC
+S050,Karan Mishra,B,HS201,Technical Communication,2,12,19,33,N,N,N,N,32,27,84.38,SYNTHETIC
+S050,Karan Mishra,B,MA201,Discrete Mathematics,3,12,18,30,N,N,N,N,48,40,83.33,SYNTHETIC
+S051,Isha Kumar,B,CS201,Data Structures,4,17,26,44,N,N,N,N,64,55,85.94,SYNTHETIC
+S051,Isha Kumar,B,CS202,Database Management Systems,4,18,25,38,N,N,N,N,64,57,89.06,SYNTHETIC
+S051,Isha Kumar,B,CS203,Operating Systems,3,14,,40,N,Y,N,N,48,36,75.0,SYNTHETIC
+S051,Isha Kumar,B,CS204,Computer Organization,3,13,18,31,N,N,N,N,48,40,83.33,SYNTHETIC
+S051,Isha Kumar,B,HS201,Technical Communication,2,13,23,38,N,N,N,N,32,28,87.5,SYNTHETIC
+S051,Isha Kumar,B,MA201,Discrete Mathematics,3,14,23,36,N,N,N,N,48,43,89.58,SYNTHETIC
+S052,Tanvi Saxena,B,CS201,Data Structures,4,15,24,37,N,N,N,N,64,51,79.69,SYNTHETIC
+S052,Tanvi Saxena,B,CS202,Database Management Systems,4,13,20,33,N,N,N,N,64,54,84.38,SYNTHETIC
+S052,Tanvi Saxena,B,CS203,Operating Systems,3,18,27,45,N,N,N,N,48,40,83.33,SYNTHETIC
+S052,Tanvi Saxena,B,CS204,Computer Organization,3,16,25,41,N,N,N,N,48,43,89.58,SYNTHETIC
+S052,Tanvi Saxena,B,HS201,Technical Communication,2,9,15,25,N,N,N,N,32,28,87.5,SYNTHETIC
+S052,Tanvi Saxena,B,MA201,Discrete Mathematics,3,15,20,36,N,N,N,N,48,43,89.58,SYNTHETIC
+S053,Isha Malhotra,B,CS201,Data Structures,4,16,23,39,N,N,N,N,64,63,98.44,SYNTHETIC
+S053,Isha Malhotra,B,CS202,Database Management Systems,4,15,22,36,N,N,N,N,64,57,89.06,SYNTHETIC
+S053,Isha Malhotra,B,CS203,Operating Systems,3,16,28,39,N,N,N,N,48,45,93.75,SYNTHETIC
+S053,Isha Malhotra,B,CS204,Computer Organization,3,15,22,41,N,N,N,N,48,45,93.75,SYNTHETIC
+S053,Isha Malhotra,B,HS201,Technical Communication,2,16,,39,N,Y,N,N,32,32,100.0,SYNTHETIC
+S053,Isha Malhotra,B,MA201,Discrete Mathematics,3,19,27,45,N,N,N,N,48,47,97.92,SYNTHETIC
+S054,Arjun Joshi,B,CS201,Data Structures,4,11,16,28,N,N,N,N,64,53,82.81,SYNTHETIC
+S054,Arjun Joshi,B,CS202,Database Management Systems,4,13,20,34,N,N,N,N,64,49,76.56,SYNTHETIC
+S054,Arjun Joshi,B,CS203,Operating Systems,3,8,12,22,N,N,N,N,48,36,75.0,SYNTHETIC
+S054,Arjun Joshi,B,CS204,Computer Organization,3,13,16,32,N,N,N,N,48,34,70.83,SYNTHETIC
+S054,Arjun Joshi,B,HS201,Technical Communication,2,9,16,27,N,N,N,N,32,22,68.75,SYNTHETIC
+S054,Arjun Joshi,B,MA201,Discrete Mathematics,3,10,13,23,N,N,N,N,48,33,68.75,SYNTHETIC
+S055,Saanvi Rao,B,CS201,Data Structures,4,5,5,9,N,N,N,N,64,30,46.88,SYNTHETIC
+S055,Saanvi Rao,B,CS202,Database Management Systems,4,6,10,15,N,N,N,N,64,29,45.31,SYNTHETIC
+S055,Saanvi Rao,B,CS203,Operating Systems,3,9,11,16,N,N,N,N,48,32,66.67,SYNTHETIC
+S055,Saanvi Rao,B,CS204,Computer Organization,3,9,13,17,N,N,N,N,48,25,52.08,SYNTHETIC
+S055,Saanvi Rao,B,HS201,Technical Communication,2,8,9,19,N,N,N,N,32,14,43.75,SYNTHETIC
+S055,Saanvi Rao,B,MA201,Discrete Mathematics,3,7,10,17,N,N,N,N,48,28,58.33,SYNTHETIC
+S056,Krishna Chopra,B,CS201,Data Structures,4,13,19,32,N,N,N,N,64,55,85.94,SYNTHETIC
+S056,Krishna Chopra,B,CS202,Database Management Systems,4,14,21,34,N,N,N,N,64,53,82.81,SYNTHETIC
+S056,Krishna Chopra,B,CS203,Operating Systems,3,14,23,35,N,N,N,N,48,44,91.67,SYNTHETIC
+S056,Krishna Chopra,B,CS204,Computer Organization,3,15,19,37,N,N,N,N,48,46,95.83,SYNTHETIC
+S056,Krishna Chopra,B,HS201,Technical Communication,2,11,19,30,N,N,N,N,32,27,84.38,SYNTHETIC
+S056,Krishna Chopra,B,MA201,Discrete Mathematics,3,10,16,28,N,N,N,N,48,40,83.33,SYNTHETIC
+S057,Priya Iyer,B,CS201,Data Structures,4,9,15,24,N,N,N,N,64,52,81.25,SYNTHETIC
+S057,Priya Iyer,B,CS202,Database Management Systems,4,10,17,29,N,N,N,N,64,51,79.69,SYNTHETIC
+S057,Priya Iyer,B,CS203,Operating Systems,3,8,17,24,N,N,N,N,48,41,85.42,SYNTHETIC
+S057,Priya Iyer,B,CS204,Computer Organization,3,11,17,26,N,N,N,N,48,35,72.92,SYNTHETIC
+S057,Priya Iyer,B,HS201,Technical Communication,2,12,19,29,N,N,N,N,32,27,84.38,SYNTHETIC
+S057,Priya Iyer,B,MA201,Discrete Mathematics,3,11,17,31,N,N,N,N,48,43,89.58,SYNTHETIC
+S058,Myra Kumar,B,CS201,Data Structures,4,12,20,33,N,N,N,N,64,43,67.19,SYNTHETIC
+S058,Myra Kumar,B,CS202,Database Management Systems,4,11,17,27,N,N,N,N,64,43,67.19,SYNTHETIC
+S058,Myra Kumar,B,CS203,Operating Systems,3,11,18,29,N,N,N,N,48,30,62.5,SYNTHETIC
+S058,Myra Kumar,B,CS204,Computer Organization,3,14,21,33,N,N,N,N,48,34,70.83,SYNTHETIC
+S058,Myra Kumar,B,HS201,Technical Communication,2,13,17,27,N,N,N,N,32,23,71.88,SYNTHETIC
+S058,Myra Kumar,B,MA201,Discrete Mathematics,3,14,22,33,N,N,N,N,48,33,68.75,SYNTHETIC
+S059,Navya Iyer,B,CS201,Data Structures,4,18,26,45,N,N,N,N,64,64,100.0,SYNTHETIC
+S059,Navya Iyer,B,CS202,Database Management Systems,4,19,30,48,N,N,N,N,64,62,96.88,SYNTHETIC
+S059,Navya Iyer,B,CS203,Operating Systems,3,19,27,44,N,N,N,N,48,46,95.83,SYNTHETIC
+S059,Navya Iyer,B,CS204,Computer Organization,3,18,28,42,N,N,N,N,48,45,93.75,SYNTHETIC
+S059,Navya Iyer,B,HS201,Technical Communication,2,16,25,41,N,N,N,N,32,29,90.62,SYNTHETIC
+S059,Navya Iyer,B,MA201,Discrete Mathematics,3,15,21,39,N,N,N,N,48,47,97.92,SYNTHETIC
+S060,Aadhya Sharma,B,CS201,Data Structures,4,8,13,21,N,N,N,N,64,44,68.75,SYNTHETIC
+S060,Aadhya Sharma,B,CS202,Database Management Systems,4,11,17,26,N,N,N,N,64,53,82.81,SYNTHETIC
+S060,Aadhya Sharma,B,CS203,Operating Systems,3,12,18,31,N,N,N,N,48,40,83.33,SYNTHETIC
+S060,Aadhya Sharma,B,CS204,Computer Organization,3,10,13,18,N,N,N,N,48,37,77.08,SYNTHETIC
+S060,Aadhya Sharma,B,HS201,Technical Communication,2,10,13,25,N,N,N,N,32,18,56.25,SYNTHETIC
+S060,Aadhya Sharma,B,MA201,Discrete Mathematics,3,13,20,28,N,N,N,N,48,36,75.0,SYNTHETIC

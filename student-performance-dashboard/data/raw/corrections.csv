@@ -1,0 +1,9 @@
+table,student_id,subject_code,month,field,corrected_value,reason,data_source
+marks,S051,CS204,,midterm_marks,18,Blank in marks sheet; value confirmed from answer script (SYNTHETIC),SYNTHETIC
+marks,S032,CS201,,assignment_marks,12,Blank in marks sheet; value confirmed from answer script (SYNTHETIC),SYNTHETIC
+marks,S044,CS204,,endsem_marks,15,Blank in marks sheet; value confirmed from answer script (SYNTHETIC),SYNTHETIC
+marks,S008,CS204,,endsem_marks,23,Typing error (above maximum); value confirmed from answer script (SYNTHETIC),SYNTHETIC
+marks,S031,MA201,,assignment_marks,13,Typing error (above maximum); value confirmed from answer script (SYNTHETIC),SYNTHETIC
+attendance,S022,CS204,2026-10-01,classes_attended,5,Attended > held; value confirmed from attendance register (SYNTHETIC),SYNTHETIC
+attendance,S002,CS202,2026-10-01,classes_attended,15,Attended > held; value confirmed from attendance register (SYNTHETIC),SYNTHETIC
+attendance,S055,MA201,2026-10-01,classes_attended,3,Attended > held; value confirmed from attendance register (SYNTHETIC),SYNTHETIC

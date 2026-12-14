@@ -1,0 +1,42 @@
+issue_id,table,issue_type,student_id,subject_code,month,field,raw_value,detail,action_taken,data_source
+DQ001,marks,DUPLICATE_ROW,S033,CS203,,,,Exact duplicate row,Removed the extra copy,SYNTHETIC
+DQ002,marks,DUPLICATE_ROW,S057,CS204,,,,Exact duplicate row,Removed the extra copy,SYNTHETIC
+DQ003,marks,DUPLICATE_ROW,S034,HS201,,,,Exact duplicate row,Removed the extra copy,SYNTHETIC
+DQ004,marks,NAME_FORMAT,S010,HS201,,,PRIYA PATEL,'PRIYA PATEL' -> 'Priya Patel',"Standardised (single spaces, Title Case)",SYNTHETIC
+DQ005,marks,STUDENT_ID_FORMAT,S014,CS201,,,S014 ,'S014 ' -> 'S014',"Standardised (trim spaces, UPPER CASE)",SYNTHETIC
+DQ006,marks,ABSENT_FORMAT,S014,CS203,,endsem_marks,ab,Absent written as 'ab',Standardised to 'AB',SYNTHETIC
+DQ007,marks,NAME_FORMAT,S019,MA201,,,reyansh das,'reyansh das' -> 'Reyansh Das',"Standardised (single spaces, Title Case)",SYNTHETIC
+DQ008,marks,NAME_FORMAT,S021,CS203,,,reyansh reddy,'reyansh reddy' -> 'Reyansh Reddy',"Standardised (single spaces, Title Case)",SYNTHETIC
+DQ009,marks,SUBJECT_CODE_FORMAT,S025,CS202,,,cs202,'cs202' -> 'CS202',"Standardised (trim spaces, UPPER CASE)",SYNTHETIC
+DQ010,marks,NAME_FORMAT,S026,CS202,,,MYRA BOSE,'MYRA BOSE' -> 'Myra Bose',"Standardised (single spaces, Title Case)",SYNTHETIC
+DQ011,marks,SUBJECT_CODE_FORMAT,S028,CS202,,, CS202,' CS202' -> 'CS202',"Standardised (trim spaces, UPPER CASE)",SYNTHETIC
+DQ012,marks,NAME_FORMAT,S035,CS202,,,  Dhruv Malhotra  ,'  Dhruv Malhotra  ' -> 'Dhruv Malhotra',"Standardised (single spaces, Title Case)",SYNTHETIC
+DQ013,marks,ABSENT_FORMAT,S040,CS204,,midterm_marks,Absent,Absent written as 'Absent',Standardised to 'AB',SYNTHETIC
+DQ014,marks,SUBJECT_CODE_FORMAT,S042,HS201,,,hs201,'hs201' -> 'HS201',"Standardised (trim spaces, UPPER CASE)",SYNTHETIC
+DQ015,marks,NAME_FORMAT,S044,CS201,,,Aditya   Malhotra,'Aditya   Malhotra' -> 'Aditya Malhotra',"Standardised (single spaces, Title Case)",SYNTHETIC
+DQ016,marks,SUBJECT_CODE_FORMAT,S045,CS201,,,CS201 ,'CS201 ' -> 'CS201',"Standardised (trim spaces, UPPER CASE)",SYNTHETIC
+DQ017,marks,STUDENT_ID_FORMAT,S050,CS204,,, s050,' s050' -> 'S050',"Standardised (trim spaces, UPPER CASE)",SYNTHETIC
+DQ018,marks,STUDENT_ID_FORMAT,S054,MA201,,,s054,'s054' -> 'S054',"Standardised (trim spaces, UPPER CASE)",SYNTHETIC
+DQ019,marks,UNKNOWN_SUBJECT,S040,XX999,,,,Subject code not in subjects.csv,Removed the row,SYNTHETIC
+DQ020,marks,MISSING_VALUE,S032,CS201,,assignment_marks,,Mark cell is blank and not marked absent,Corrected to 12 from corrections.csv (Blank in marks sheet; value confirmed from answer script (SYNTHETIC)),SYNTHETIC
+DQ021,marks,OUT_OF_RANGE,S031,MA201,,assignment_marks,30,Mark 30 is outside 0 to 20,Corrected to 13 from corrections.csv (Typing error (above maximum); value confirmed from answer script (SYNTHETIC)),SYNTHETIC
+DQ022,marks,MISSING_VALUE,S051,CS204,,midterm_marks,,Mark cell is blank and not marked absent,Corrected to 18 from corrections.csv (Blank in marks sheet; value confirmed from answer script (SYNTHETIC)),SYNTHETIC
+DQ023,marks,MISSING_VALUE,S044,CS204,,endsem_marks,,Mark cell is blank and not marked absent,Corrected to 15 from corrections.csv (Blank in marks sheet; value confirmed from answer script (SYNTHETIC)),SYNTHETIC
+DQ024,marks,OUT_OF_RANGE,S008,CS204,,endsem_marks,55,Mark 55 is outside 0 to 50,Corrected to 23 from corrections.csv (Typing error (above maximum); value confirmed from answer script (SYNTHETIC)),SYNTHETIC
+DQ025,attendance,DUPLICATE_ROW,S006,MA201,2026-08-01,,,Exact duplicate row,Removed the extra copy,SYNTHETIC
+DQ026,attendance,DUPLICATE_ROW,S040,CS201,2026-09-01,,,Exact duplicate row,Removed the extra copy,SYNTHETIC
+DQ027,attendance,MONTH_FORMAT,S003,CS201,2026-09-01,,01/09/2026,Month '01/09/2026' -> '2026-09-01',Converted to YYYY-MM-01,SYNTHETIC
+DQ028,attendance,MONTH_FORMAT,S005,HS201,2026-08-01,,Aug-2026,Month 'Aug-2026' -> '2026-08-01',Converted to YYYY-MM-01,SYNTHETIC
+DQ029,attendance,MONTH_FORMAT,S009,CS203,2026-11-01,,01/11/2026,Month '01/11/2026' -> '2026-11-01',Converted to YYYY-MM-01,SYNTHETIC
+DQ030,attendance,MONTH_FORMAT,S015,HS201,2026-08-01,,Aug-2026,Month 'Aug-2026' -> '2026-08-01',Converted to YYYY-MM-01,SYNTHETIC
+DQ031,attendance,MONTH_FORMAT,S017,MA201,2026-10-01,,Oct-2026,Month 'Oct-2026' -> '2026-10-01',Converted to YYYY-MM-01,SYNTHETIC
+DQ032,attendance,MONTH_FORMAT,S021,CS203,2026-11-01,,01/11/2026,Month '01/11/2026' -> '2026-11-01',Converted to YYYY-MM-01,SYNTHETIC
+DQ033,attendance,MONTH_FORMAT,S028,HS201,2026-08-01,,01/08/2026,Month '01/08/2026' -> '2026-08-01',Converted to YYYY-MM-01,SYNTHETIC
+DQ034,attendance,MONTH_FORMAT,S032,HS201,2026-10-01,,01/10/2026,Month '01/10/2026' -> '2026-10-01',Converted to YYYY-MM-01,SYNTHETIC
+DQ035,attendance,MONTH_FORMAT,S036,CS204,2026-09-01,,Sep-2026,Month 'Sep-2026' -> '2026-09-01',Converted to YYYY-MM-01,SYNTHETIC
+DQ036,attendance,MONTH_FORMAT,S051,CS202,2026-08-01,,Aug-2026,Month 'Aug-2026' -> '2026-08-01',Converted to YYYY-MM-01,SYNTHETIC
+DQ037,attendance,ORPHAN_STUDENT,S999,CS201,2026-08-01,,,Student not present in the marks sheet,Removed the row,SYNTHETIC
+DQ038,attendance,ORPHAN_STUDENT,S998,CS202,2026-09-01,,,Student not present in the marks sheet,Removed the row,SYNTHETIC
+DQ039,attendance,ATTENDED_GT_HELD,S002,CS202,2026-10-01,classes_attended,18,Attended 18 but only 16 classes held,Corrected to 15 from corrections.csv (Attended > held; value confirmed from attendance register (SYNTHETIC)),SYNTHETIC
+DQ040,attendance,ATTENDED_GT_HELD,S022,CS204,2026-10-01,classes_attended,14,Attended 14 but only 12 classes held,Corrected to 5 from corrections.csv (Attended > held; value confirmed from attendance register (SYNTHETIC)),SYNTHETIC
+DQ041,attendance,ATTENDED_GT_HELD,S055,MA201,2026-10-01,classes_attended,14,Attended 14 but only 12 classes held,Corrected to 3 from corrections.csv (Attended > held; value confirmed from attendance register (SYNTHETIC)),SYNTHETIC
