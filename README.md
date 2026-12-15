@@ -5,7 +5,7 @@ Stack: **Python (Pandas, NumPy, Matplotlib), Oracle SQL and PL/SQL, Microsoft Po
  
 > **All data is SYNTHETIC** (computer-generated). No real students.
  
-**Name:** [your name] | **Roll no.:** [your roll number] | **Demo video:** [paste link]
+**Name:** Ankita Kumari Gupta | **Roll no.:** 2500320100211 | 
  
 ## What it does
 1. **Python** cleans and merges marks and attendance (`src/clean_and_merge.py`).
